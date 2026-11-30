@@ -1,7 +1,7 @@
 # UTTP — ACTIVE INVESTIGATION
 
 **WinterGate Intelligence Collective**
-**Status: ACTIVE** - **2026-09-17**
+**Status: ACTIVE (OBSERVATION PERIOD)** - **2026-09-17**
 **Archive organization:** v3 — **2026-11-19**
 **Public release:** **6 GB** — see `01_ARCHIVE_RELEASE/`
 
