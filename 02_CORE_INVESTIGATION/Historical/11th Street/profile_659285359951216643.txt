@@ -1,0 +1,16 @@
+
+- USER ID: 659285359951216643
+- USERNAME: azoozmoh009913
+- GLOBAL NAME: UTTP General Kqlls
+- ACCOUNT CREATED: 2019-12-25 01:44:38 UTC
+
+- AVATAR URL: https://cdn.discordapp.com/avatars/659285359951216643/2eef6698232a08c46cbc78763446c38b.png?size=256
+
+- GATEKEEPER DATA:
+    • Role: blacklisted
+    • Threat Score: 75
+    • Blacklisted: True
+    • Blacklist Reason: UTTP affiliated found in server owned by ZackDFilms announced on X calling UTTP to join
+
+- MATCH SIMILARITY: 0%
+- PRIMARY SOURCE: DISCORD_API
