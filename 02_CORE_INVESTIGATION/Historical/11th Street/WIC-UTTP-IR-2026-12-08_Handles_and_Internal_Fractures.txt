@@ -50,7 +50,7 @@ HANDLE                  | DISPLAY NAME                          | ROLE / AFFILIA
 @VideoGameCan           | SuperBased12                          | Ideological account, not UTTP-branded
 @yaroslav23902          | GasMask                               | Ideological account, not UTTP-branded
 @BlickyLeakz            | (referenced in reply chain)           | Intermediary account
-@sucks_preston          | (addressed as "rudro")               | Referenced by @UTTParchive
+@sucks_preston          | (addressed as "rudro")                | Referenced by @UTTParchive
 @WinterGateIC           | WinterGateIC                          | Subject of this archive
 
 ================================================
@@ -133,7 +133,7 @@ that their goal is to dox someone. what a degenerate clown"
 @WinterGateIC: "they monitor UTTP for sure bud"
 
 @UTTParchive (16h): "no they don't nathaniel"
-— UTTP management addresses WIC operator by the name "Nathaniel."
+— UTTP management addresses WIC operator by the name "REDACTED."
 — RECORDED AS CLAIM. Not independently verified by this archive.
 
 @leheckinphonk: "goal to dox tomas but thats not gonna happen unless he
@@ -188,7 +188,7 @@ individuals.
 
 @SHIEEEEEETMAYNE (5h): "you say the same things over and over again
 Nathaniel"
-— Second independent reference to the name "Nathaniel."
+— Second independent reference to the name "REDACTED."
 
 ================================================
 4. KEY INTELLIGENCE FINDINGS
@@ -237,7 +237,7 @@ Both were voluntarily disclosed in public posts.
 
 4.7 Claims Regarding WIC Operator Identity
 Two accounts (@UTTParchive and @SHIEEEEEETMAYNE) independently addressed
-the WIC operator as "Nathaniel." This is recorded as a claim made by the
+the WIC operator as "REDACTED." This is recorded as a claim made by the
 network. This archive does not confirm or deny operator identity.
 
 4.8 Prior-Alias Disclosure
