@@ -157,7 +157,7 @@ All content referenced is publicly posted on X. Claims made by any party are rec
 `@WinterGateIC`: *"they monitor UTTP for sure bud"*
 
 `@UTTParchive` (16h): *"no they don't nathaniel"*
-— UTTP management addresses the WIC operator as "Nathaniel."
+— UTTP management addresses the WIC operator as "REDACTED."
 — **Recorded as a claim.** Not independently verified by this archive.
 
 `@leheckinphonk`:
@@ -202,7 +202,7 @@ All content referenced is publicly posted on X. Claims made by any party are rec
 `@WinterGateIC` (17h): *"Are you done crying like a baby bud"*
 
 `@SHIEEEEEETMAYNE` (5h): *"you say the same things over and over again Nathaniel"*
-— Second independent reference to the name "Nathaniel."
+— Second independent reference to the name "REDACTED."
 
 ---
 
@@ -251,7 +251,7 @@ Both were voluntarily disclosed in public posts.
 
 ### 5.7 Claims Regarding WIC Operator Identity
 
-Two accounts (`@UTTParchive` and `@SHIEEEEEETMAYNE`) independently addressed the WIC operator as "Nathaniel." This is recorded as a claim made by the network. This archive does not confirm or deny operator identity.
+Two accounts (`@UTTParchive` and `@SHIEEEEEETMAYNE`) independently addressed the WIC operator as "REDACTED." This is recorded as a claim made by the network. This archive does not confirm or deny operator identity.
 
 ### 5.8 Prior-Alias Disclosure
 
