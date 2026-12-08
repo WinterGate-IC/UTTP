@@ -36,7 +36,7 @@
 
 | Display Name | Username | User ID | Notes |
 |---|---|---|---|
-| UTTP General Kqlls | (not captured) | `3432454542534434325435431` | Malformed/placeholder ID — verify |
+| UTTP General Kqlls | (captured) | `659285359951216643` | ID — verified |
 | Evita Amenzi | `grimsbyspammer` | `1575814934128762973` | Linked to Klasky Csupo / Robosplaat cluster |
 | ThyGreatestEpikface2026 | `spawnmaxxin` | `1575814934128762973` | **Duplicate UID with above — flag** |
 | UTubeMoralityPolice | `thanksteamforever` | `1577730496065044505` | UTTP-branded handle |
