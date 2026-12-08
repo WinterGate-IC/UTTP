@@ -1,0 +1,24 @@
+============================================================
+GATEKEEPER - UNIVERSAL BLACKLIST CASE FILE
+Generated: 2026-12-08T12:01:18.907317
+============================================================
+
+Discord ID:     659285359951216643
+Mention:        <@659285359951216643>
+Username:       azoozmoh009913
+Risk Level:     HIGH
+Threat Scoring: HIGH (75/100)
+Report ID:      None
+Role:           blacklisted
+Blacklisted:    YES
+Blacklisted By: 1471145129770225848
+Blacklisted At: 2026-11-25 02:21:17
+First Seen:     2026-11-25 02:21:17
+Last Seen:      2026-11-25 02:21:17
+Reason:         UTTP affiliated found in server owned by ZackDFilms announced on X calling UTTP to join
+Scope:          GLOBAL
+Aliases:        UTTP General Kqlls
+
+============================================================
+END OF REPORT
+============================================================
