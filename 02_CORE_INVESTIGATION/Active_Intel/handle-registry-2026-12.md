@@ -63,7 +63,6 @@ These names appear in public posts. They are **recorded as claims**. This archiv
 | "kuo" | Long-running operator of 11th Street | `@leheckinphonk`, `@UTTParchive` (indirectly) | `UNVERIFIED` |
 | "Ordzi" | UTTP news/promo account operator | `@UTTPNewsCenter` (self-ID) | `SELF-ID` |
 | "kos" | Former DPOS member | `@SHIEEEEEETMAYNE`, `@leheckinphonk` | `SELF-ID` |
-| "Nathaniel" | WIC operator | `@UTTParchive`, `@SHIEEEEEETMAYNE` | `CLAIMED` |
 | "rudro" | Unknown | `@UTTParchive` (address) | `CLAIMED` |
 | "tomas" | DPOS-associated | Multiple accounts | `CONTESTED` |
 | "AgentJT" | UTTP management | `@UTTParchive` (display name) | `SELF-ID` |
